@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>კონტაქტი, მოგვწერე | ქვევრის სახლი</title>
+  <meta name="description" content="დაგვიკავშირდი ქართულ ღვინოსთან დაკავშირებული კითხვებით საკონტაქტო ფორმის საშუალებით.">
+  <meta name="keywords" content="ქართული ღვინო, ქვევრი, საფერავი, რქაწითელი, კახეთი">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://qvevris-saxli.netlify.app/contact.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ka_GE">
+  <meta property="og:title" content="კონტაქტი, მოგვწერე | ქვევრის სახლი">
+  <meta property="og:description" content="დაგვიკავშირდი ქართულ ღვინოსთან დაკავშირებული კითხვებით საკონტაქტო ფორმის საშუალებით.">
+  <meta property="og:url" content="https://qvevris-saxli.netlify.app/contact.html">
+  <meta name="theme-color" content="#3b0d1f">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;600&family=Noto+Serif+Georgian:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+:root{--wine:#3b0d1f;--wine-2:#6b1a38;--clay:#a64b2a;--gold:#d9b44a;--cream:#f8f2e8;--paper:#fffdf9;--ink:#2a1a1f;
+  --serif:"Noto Serif Georgian",Georgia,serif;--sans:"Noto Sans Georgian",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--cream);line-height:1.7}
+h1,h2,h3,.logo,blockquote,.big{font-family:var(--serif);line-height:1.3;overflow-wrap:anywhere}
+h1{font-size:clamp(1.7rem,4.5vw,3rem);margin-bottom:1rem}
+h2{font-size:clamp(1.35rem,3vw,2rem);margin-bottom:1.2rem}
+h3{font-size:1.15rem;margin-bottom:.4rem}
+img,svg{max-width:100%}
+[hidden]{display:none!important}
+.wrap{width:min(1120px,100% - 2rem);margin-inline:auto}
+.narrow{max-width:760px}
+.center{text-align:center;margin-top:1.8rem}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:20}
+a{color:var(--wine-2);transition:color .25s,background-size .25s}
+a:hover{color:var(--clay)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.site-header{position:sticky;top:0;z-index:10;background:var(--wine);box-shadow:0 2px 12px #0004}
+.bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.5rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.15rem;text-decoration:none}
+.site-header a,.site-footer a{color:var(--cream)}
+#menu{display:flex;list-style:none;gap:1.4rem;align-items:center}
+#menu a{text-decoration:none;padding:.35rem 0;background:linear-gradient(var(--gold),var(--gold)) left bottom/0 2px no-repeat}
+#menu a:hover,#menu a[aria-current=page]{color:var(--gold);background-size:100% 2px}
+#menu .nav-cta{border:1px solid var(--gold);border-radius:99px;padding:.3rem 1.1rem;background:none}
+#menu .nav-cta:hover,#menu .nav-cta[aria-current=page]{background:var(--gold);color:var(--wine)}
+.menu-btn{display:none;background:none;border:1px solid var(--cream);color:var(--cream);border-radius:8px;padding:.4rem .8rem;font:inherit;cursor:pointer;transition:.25s}
+.menu-btn:hover{background:var(--cream);color:var(--wine)}
+.btn{display:inline-block;font:600 1rem var(--sans);text-decoration:none;border:2px solid transparent;border-radius:99px;padding:.7rem 1.6rem;cursor:pointer;transition:transform .2s,background-color .2s,color .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 8px 18px #0003}
+.btn-gold{background:var(--gold);color:var(--wine)}.btn-gold:hover{background:#f0d27a;color:var(--wine)}
+.btn-ghost{border-color:var(--cream);color:var(--cream)}.btn-ghost:hover{background:var(--cream);color:var(--wine)}
+.btn-wine{background:var(--wine-2);color:#fff}.btn-wine:hover{background:var(--clay);color:#fff}
+.actions{display:flex;flex-wrap:wrap;gap:1rem;margin-top:1.6rem}
+.hero,.page-head{background:radial-gradient(circle at 80% 30%,var(--wine-2),var(--wine) 65%);color:var(--cream)}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;padding:4rem 0}
+.hero-art{width:100%;max-width:420px;justify-self:center}
+.eyebrow{color:var(--gold);font-weight:600;margin-bottom:.6rem}
+.page-head{padding:3rem 0;text-align:center}
+.section{padding:3.5rem 0}
+.alt{background:#efe4d1}
+.grid{display:grid;gap:1.4rem}
+.three{grid-template-columns:repeat(3,1fr)}
+.four{grid-template-columns:repeat(4,1fr)}
+.box,.card,.form,details{background:var(--paper);border-radius:16px;padding:1.4rem;box-shadow:0 4px 16px #3b0d1f14}
+.box,.card{transition:transform .25s,box-shadow .25s;min-width:0;overflow-wrap:anywhere}
+.box:hover,.card:hover{transform:translateY(-6px);box-shadow:0 12px 28px #3b0d1f2b}
+.big{font-size:2.4rem;color:var(--clay);font-weight:700}
+.bottle{display:block;height:190px;margin:0 auto 1rem;transition:transform .3s}
+.card:hover .bottle{transform:rotate(-6deg)}
+.tag{color:var(--clay);font-size:.85rem;font-weight:600}
+dl{margin-top:.8rem;font-size:.9rem;border-top:1px solid #0001;padding-top:.6rem}
+dt{font-weight:600}dd{margin-bottom:.3rem}
+.filters,.tabs{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-bottom:2rem}
+.chip{font:inherit;background:var(--paper);color:var(--wine);border:1px solid var(--wine-2);border-radius:99px;padding:.45rem 1.1rem;cursor:pointer;transition:.2s}
+.chip:hover{background:#f0d9de}
+.chip[aria-pressed=true]{background:var(--wine-2);color:#fff}
+.steps{list-style:none;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding:0 0 1.6rem 3.6rem}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:2.4rem;height:2.4rem;border-radius:50%;background:var(--clay);color:#fff;display:grid;place-items:center;font-weight:600}
+blockquote{font-size:1.4rem;max-width:760px;margin:0 auto 1.8rem;color:var(--wine-2)}
+.two{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start}
+.form{display:flex;flex-direction:column;gap:.45rem}
+.form h2{margin-bottom:.4rem}
+label{font-weight:600;font-size:.93rem;margin-top:.4rem}
+input,select,textarea{width:100%;font:inherit;padding:.65rem .8rem;border:1px solid #c9b8a6;border-radius:10px;background:#fff;color:var(--ink);transition:border-color .2s}
+input:hover,select:hover,textarea:hover{border-color:var(--clay)}
+.check{display:flex;gap:.6rem;align-items:center;font-weight:400}
+.check input{width:auto}
+.form .btn{margin-top:.9rem}
+.status{min-height:1.6em;font-weight:600}.status.ok{color:#2e6b2e}.status.err{color:#a11d1d}
+.auth{max-width:460px;margin:auto}
+details{margin-bottom:.8rem}summary{cursor:pointer;font-weight:600;transition:color .2s}summary:hover{color:var(--clay)}
+.site-footer{background:var(--wine);color:var(--cream);padding:2.5rem 0 1.2rem}
+.foot{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.foot h2{font-size:1.05rem;margin-bottom:.6rem;color:var(--gold)}
+.foot ul{list-style:none}
+.site-footer a:hover{color:var(--gold)}
+.note{margin-top:1.8rem;padding-top:1rem;border-top:1px solid #fff2;font-size:.85rem;text-align:center}
+@media (max-width:960px){
+  .four,.three{grid-template-columns:repeat(2,1fr)}
+  .hero-grid,.two{grid-template-columns:1fr}
+  .menu-btn{display:block}
+  nav{width:100%}
+  .js #menu{display:none}
+  #menu{flex-direction:column;align-items:flex-start;gap:.6rem;padding:.6rem 0}
+  .js #menu.open{display:flex}
+}
+@media (max-width:600px){
+  .three,.four,.foot{grid-template-columns:1fr}
+  .hero-grid{padding:2.5rem 0}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.photo{height:260px;width:100%;object-fit:contain;mix-blend-mode:multiply}
+.photo.scene{mix-blend-mode:normal;object-fit:cover;border-radius:10px}
+</style>
+</head>
+<body>
+  <a class="skip" href="#main">მთავარ შინაარსზე გადასვლა</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="logo" href="index.html"><img src="images/favicon.svg" alt="" width="34" height="34"><span>ქვევრის სახლი</span></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">☰ მენიუ</button>
+      <nav aria-label="მთავარი ნავიგაცია"><ul id="menu"><li><a href="index.html">მთავარი</a></li><li><a href="wines.html">ღვინოები</a></li><li><a href="history.html">ქვევრი და ისტორია</a></li><li><a href="contact.html" aria-current="page">კონტაქტი</a></li><li><a href="account.html" class="nav-cta">შესვლა</a></li></ul></nav>
+    </div>
+  </header>
+  <main id="main">
+
+<section class="page-head"><div class="wrap"><h1>კონტაქტი</h1><p>გაქვს კითხვა? მოგვწერე.</p></div></section>
+<section class="section wrap two">
+  <form class="form" id="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+    <h2>საკონტაქტო ფორმა</h2>
+    <input type="hidden" name="form-name" value="contact">
+    <p hidden><label>არ შეავსოთ: <input name="bot-field"></label></p>
+    <label for="name">სახელი</label><input id="name" name="name" type="text" required autocomplete="name" minlength="2">
+    <label for="email">ელფოსტა</label><input id="email" name="email" type="email" required autocomplete="email">
+    <label for="subject">თემა</label><select id="subject" name="subject"><option>კითხვა ღვინის შესახებ</option><option>დეგუსტაცია</option><option>სხვა</option></select>
+    <label for="message">შეტყობინება</label><textarea id="message" name="message" rows="5" required minlength="10"></textarea>
+    <button class="btn btn-wine" type="submit">გაგზავნა</button>
+    <p class="status" role="status"></p>
+  </form>
+  <div><h2>ხშირი კითხვები</h2>
+    <details><summary>რა განსხვავებაა ქარვისფერ და თეთრ ღვინოს შორის?</summary><p>ქარვისფერი ღვინო თეთრი ყურძნისგან მზადდება, მაგრამ წვენი ჭაჭასთან ერთად დუღს, რაც ფერსა და სტრუქტურას აძლევს.</p></details>
+    <details><summary>რა ტემპერატურაზე მივირთვათ ღვინო?</summary><p>თეთრი: დაახლოებით 8 დან 12°C მდე, ქარვისფერი: 12 დან 14°C მდე, წითელი მშრალი: 16 დან 18°C მდე.</p></details>
+    <details><summary>როგორ შევინახოთ ბოთლი?</summary><p>გრილ, ბნელ ადგილას; კორპიანი ბოთლი: დაწოლილ მდგომარეობაში.</p></details>
+  </div>
+</section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <div><h2>ქვევრის სახლი</h2><p>სასწავლო პროექტი ქართული ღვინის შესახებ.</p></div>
+      <div><h2>გვერდები</h2><ul><li><a href="index.html">მთავარი</a></li><li><a href="wines.html">ღვინოები</a></li><li><a href="history.html">ქვევრი და ისტორია</a></li><li><a href="contact.html">კონტაქტი</a></li><li><a href="account.html">შესვლა</a></li></ul></div>
+      <div><h2>პროექტის ბმულები</h2><ul>
+        <li><a data-link="github" href="https://github.com/" target="_blank" rel="noopener">GitHub კოდი</a></li>
+        <li><a data-link="netlify" href="https://www.netlify.com/" target="_blank" rel="noopener">Netlify საიტი</a></li>
+      </ul></div>
+    </div>
+    <p class="note wrap">18+ · ღვინო მიირთვით ზომიერად.</p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
